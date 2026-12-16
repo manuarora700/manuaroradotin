@@ -4,6 +4,8 @@ import {
   IconArrowUpRight,
   IconBrandYoutube,
   IconChevronDown,
+  IconSchool,
+  IconTools,
 } from "@tabler/icons-react";
 import { Box } from "./box";
 import { Subheading } from "./subheading";
@@ -96,7 +98,7 @@ const workItems: WorkItem[] = [
       "bg-linear-to-b from-orange-400 to-orange-600 ring-offset-orange-500",
   },
   {
-    href: "https://ai.aceternity.com",
+    href: "https://acebuilder.ai",
     domain: "acebuilder.ai",
     title: "Acebuilder",
     description: "AI landing page builder with exportable code.",
@@ -126,6 +128,18 @@ const workItems: WorkItem[] = [
       "bg-linear-to-b from-[#5B92FF] to-[#3074FE] ring-offset-[#3074FE]",
   },
   {
+    href: "https://onthistab.com",
+    domain: "onthistab.com",
+    title: "On This Tab",
+    description: "Tools for every kind of work.",
+    details:
+      "A growing set of simple, free tools for every kind of task, all in one place and ready in your browser tab.",
+    banner: "/static/images/projects/onthistab.webp",
+    icon: <IconTools className={iconClassName} />,
+    boxClassName:
+      "bg-linear-to-b from-violet-400 to-violet-600 ring-offset-violet-500",
+  },
+  {
     href: "https://youtube.com/@manuarora",
     domain: "youtube.com/@manuarora",
     title: "YouTube",
@@ -134,6 +148,18 @@ const workItems: WorkItem[] = [
       "I'm a design engineer, solo founder of Aceternity UI, and the guy who somehow turned CSS animations into a business.",
     icon: <IconBrandYoutube className={iconClassName} />,
     boxClassName: "bg-linear-to-b from-red-400 to-red-600 ring-offset-red-500",
+  },
+  {
+    href: "https://soloheads.com",
+    domain: "soloheads.com",
+    title: "Soloheads",
+    description: "My course where I teach design engineering.",
+    details:
+      "Everything I know about design engineering, from design to code to shipping, in one course. Launching in 2027.",
+    banner: "/static/images/projects/soloheads.webp",
+    icon: <IconSchool className={iconClassName} />,
+    boxClassName:
+      "bg-linear-to-b from-neutral-600 to-neutral-800 ring-offset-neutral-700",
   },
 ];
 
