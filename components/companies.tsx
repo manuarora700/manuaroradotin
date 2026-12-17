@@ -43,6 +43,11 @@ export const Companies = () => {
       description: "Open-source AI models at blazing speed.",
       icon: "/static/images/companies/fireworks.png",
     },
+    {
+      title: "Mobbin",
+      description: "Library of real-world mobile and web UI designs.",
+      icon: "/static/images/companies/mobbin.png",
+    },
   ];
   return (
     <section>
